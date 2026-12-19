@@ -1,26 +1,55 @@
 ## Hi there 👋
+<div align="center">
+
 # Илья
 
-Python-разработчик · Санкт-Петербург
+### Python-разработчик · Санкт-Петербург
 
-Пишу API на Django и довожу их до сервера: контейнеры, nginx, HTTPS,
-автоматический деплой. Люблю, когда код не просто работает, а живёт.
+Пишу API на Django и довожу их до сервера: контейнеры, nginx, HTTPS, автодеплой.
+<br>
+Люблю, когда код не просто работает, а живёт.
 
-**Учусь** — Яндекс Практикум, Python-разработчик (расширенный курс)
-**Дальше** — колледж при Политехе по веб-разработке в Петербурге - поступление летом 2027, затем бакалавриат по ИИ
-**Сейчас** — математика для ML: линейная алгебра, вероятность, градиентный спуск
-**В перспективе** — свой проект на стыке машинного обучения и медицинских данных
+<br>
 
----
+[![Почта](https://img.shields.io/badge/Почта-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:qwerty12309@yandex.ru)
 
-### Стек
+</div>
 
-**Backend** — Python · Django · DRF · Djoser · JWT
-**Данные** — PostgreSQL · ORM · миграции
-**Инфраструктура** — Docker · Docker Compose · Nginx · Gunicorn · systemd
-**Процессы** — Git · GitHub Actions · pytest · unittest · flake8
-**Ещё** — REST · Postman · Linux · VK API · React (сборка и раздача)
+<br>
 
 ---
 
-Email: qwerty12309@yandex.ru
+## 🧭 Сейчас
+
+| | |
+|:--|:--|
+| **Учусь** | Яндекс Практикум — Python-разработчик, расширенный курс |
+| **В работе** | математика для ML: линейная алгебра, вероятность, градиентный спуск |
+| **Дальше** | колледж при Политехе по веб-разработке в Петербурге - поступление летом 2027 → бакалавриат по ИИ |
+| **В перспективе** | свой проект на стыке машинного обучения и медицинских данных |
+
+<br>
+
+---
+
+## 🛠 Стек
+
+| Слой | Технологии |
+|:--|:--|
+| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white) ![Djoser](https://img.shields.io/badge/Djoser-1F4E3D?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) |
+| **Данные** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![ORM](https://img.shields.io/badge/ORM-2F6F4E?style=flat-square) ![Migrations](https://img.shields.io/badge/Миграции-3B7A57?style=flat-square) |
+| **Инфраструктура** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Compose](https://img.shields.io/badge/Compose-1D63ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=flat-square&logo=gunicorn&logoColor=white) ![systemd](https://img.shields.io/badge/systemd-1E1E1E?style=flat-square&logo=linux&logoColor=white) |
+| **Процессы** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![unittest](https://img.shields.io/badge/unittest-3776AB?style=flat-square) ![flake8](https://img.shields.io/badge/flake8-2B5B84?style=flat-square) |
+| **Ещё** | ![REST](https://img.shields.io/badge/REST-FF6C37?style=flat-square) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![VK API](https://img.shields.io/badge/VK_API-0077FF?style=flat-square&logo=vk&logoColor=white) ![React](https://img.shields.io/badge/React_сборка-61DAFB?style=flat-square&logo=react&logoColor=black) |
+
+<br>
+
+---
+
+<div align="center">
+
+**Санкт-Петербург** · открыт к стажировкам и junior-позициям
+
+[![Почта](https://img.shields.io/badge/Написать_на_почту-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:qwerty12309@yandex.ru)
+
+</div>
