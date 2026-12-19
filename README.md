@@ -1,16 +1,26 @@
 ## Hi there 👋
+# Илья
 
-<!--
-**rekacold/rekacold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python-разработчик · Санкт-Петербург
 
-Here are some ideas to get you started:
+Пишу API на Django и довожу их до сервера: контейнеры, nginx, HTTPS,
+автоматический деплой. Люблю, когда код не просто работает, а живёт.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Учусь** — Яндекс Практикум, Python-разработчик (расширенный курс)
+**Дальше** — колледж при Политехе по веб-разработке в Петербурге - поступление летом 2027, затем бакалавриат по ИИ
+**Сейчас** — математика для ML: линейная алгебра, вероятность, градиентный спуск
+**В перспективе** — свой проект на стыке машинного обучения и медицинских данных
+
+---
+
+### Стек
+
+**Backend** — Python · Django · DRF · Djoser · JWT
+**Данные** — PostgreSQL · ORM · миграции
+**Инфраструктура** — Docker · Docker Compose · Nginx · Gunicorn · systemd
+**Процессы** — Git · GitHub Actions · pytest · unittest · flake8
+**Ещё** — REST · Postman · Linux · VK API · React (сборка и раздача)
+
+---
+
+Email: qwerty12309@yandex.ru
